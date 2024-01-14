@@ -1,0 +1,7 @@
+* [AddEventListener - mdn](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
+* [Checkbox - mdn ](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/checkbox)
+* [Const - mdn](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const?retiredLocale=nl)
+* [Form steps - w3schools](https://www.w3schools.com/howto/howto_js_form_steps.asp)
+* [ForEach - mdn](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
+* [If/ else - w3schools](https://www.w3schools.com/js/js_if_else.asp)
+* [IndexOf - mdn](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
