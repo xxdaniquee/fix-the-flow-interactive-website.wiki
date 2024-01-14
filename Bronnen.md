@@ -5,3 +5,5 @@
 * [ForEach - mdn](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
 * [If/ else - w3schools](https://www.w3schools.com/js/js_if_else.asp)
 * [IndexOf - mdn](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/indexOf)
+* [Multi step form video - Web Dev Simplified](https://www.youtube.com/watch?v=VdqtdKXxKhM&ab_channel=WebDevSimplified)
+* [Multi step form video - Code with Ali](https://www.youtube.com/watch?v=slqn7XJTx6M&ab_channel=CodewithAli)
